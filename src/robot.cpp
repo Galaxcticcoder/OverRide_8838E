@@ -10,7 +10,8 @@
 #define RF_PORT 6
 #define RM_PORT 100 
 #define RB_PORT 7
-#define RatcheetClaw_port 2
+#define RatchetClaw_port 2
+#define Toggle_port 11
 #define IMU_PORT 5
 #define Intake_port 3
 #define cascade_port 4
@@ -29,11 +30,12 @@ pros::Motor RF (RF_PORT, pros::E_MOTOR_GEARSET_06, false); //keep
 pros::Motor RM (RM_PORT, pros::E_MOTOR_GEARSET_06, false); //keep
 pros::Motor RB (RB_PORT, pros::E_MOTOR_GEARSET_06, false); //keep                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 
-pros::Motor Intake (Intake_port, pros::E_MOTOR_GEARSET_06, true);
+pros::Motor Intake (Intake_port, pros::E_MOTOR_GEARSET_18, true);
 pros::Motor cascade (cascade_port, pros::E_MOTOR_GEARSET_18, false);
 pros::Motor cascade2 (cascade2_port, pros::E_MOTOR_GEARSET_18, true);
 pros::Motor banshee (banshee_PORT, pros::E_MOTOR_GEARSET_06, true);
-pros::Motor RatcheetClaw (RatcheetClaw_port, pros::E_MOTOR_GEARSET_18, true);
+pros::Motor RatchetClaw (RatchetClaw_port, pros::E_MOTOR_GEARSET_18, true);
+pros::Motor myToggle (Toggle_port, pros::E_MOTOR_GEARSET_18, true);
 
 pros::Imu imu(IMU_PORT);
 pros::Optical eyes(OPTICAL_PORT);

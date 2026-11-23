@@ -207,28 +207,26 @@ cascade.move(0);
 cascade2.move(0);
 }
 
-if(con.get_digital(E_CONTROLLER_DIGITAL_Y)){
-banshee.move(-127);
+if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_Y)){
+	claw = !claw;
+}
+RatchetClaw.move(claw ? -127 : 105);
+
+if(con.get_digital(E_CONTROLLER_DIGITAL_L1)){		
+	myToggle.move(127);	//use Intake prototype for Toggle
 }
 else{
-// Intake.move(0);
-//banshee.move(127);
-banshee.move(90);
-
-
-if(con.get_digital(E_CONTROLLER_DIGITAL_B)){
-banshee.move(127);
+	myToggle.move(0);
 }
 
-
-
-// //Claw.set_value(claw);
-// RatcheetClaw.move(claw ? -127 : 95);
+if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_LEFT)){
+	driveTurn2(30);
+}
 
 if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_A)){
 goal_safe_side_red();
-
 }
+
 if (tankToggle){
 	LF.move(con.get_analog(ANALOG_LEFT_Y));
 	LM.move(con.get_analog(ANALOG_LEFT_Y));
