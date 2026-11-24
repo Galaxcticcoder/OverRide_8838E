@@ -224,8 +224,11 @@ if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_LEFT)){
 }
 
 if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_A)){
-goal_safe_side_red();
+//goal_safe_side_red();
+skill_run();
 }
+
+
 
 if (tankToggle){
 	LF.move(con.get_analog(ANALOG_LEFT_Y));
