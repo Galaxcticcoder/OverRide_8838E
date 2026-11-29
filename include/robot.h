@@ -20,6 +20,7 @@ extern pros::Motor banshee;
 extern pros::Motor banshee2;
 extern pros::Motor RatchetClaw;
 extern pros::Motor myToggle;
+extern pros::Motor myToggle2;
 
 extern pros::Imu imu;
 extern pros::Optical eyes;

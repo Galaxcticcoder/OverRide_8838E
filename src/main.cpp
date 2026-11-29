@@ -213,10 +213,12 @@ if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_Y)){
 RatchetClaw.move(claw ? -127 : 105);
 
 if(con.get_digital(E_CONTROLLER_DIGITAL_L1)){		
-	myToggle.move(127);	//use Intake prototype for Toggle
+	myToggle.move(127);
+	myToggle2.move(127);
 }
 else{
 	myToggle.move(0);
+	myToggle2.move(0);
 }
 
 if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_LEFT)){
@@ -228,7 +230,9 @@ if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_A)){
 skill_run();
 }
 
-
+if(con.get_digital_new_press(E_CONTROLLER_DIGITAL_B)){
+	RightSide();
+}
 
 if (tankToggle){
 	LF.move(con.get_analog(ANALOG_LEFT_Y));
